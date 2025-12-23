@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container border border-1 text-center mt-4">
+        <h3 class="py-3 title">LOVE Calculator 📱💖</h3>
+
+        <div class="row flex-column flex-md-row mt-4">
+            <div class="col border border-1 p-3 text-white">
+                <div class="input-box1 container">
+                    <label for="name1" class="form-label text-white float-start fs-5">Enter Your Name</label>
+                    <input id="name1" type="text" class="form-control bg-dark text-light" >
+                    <select id="select1" class="form-select mt-3 w-50 bg-dark text-light">
+                        <option value="male">male</option>
+                        <option value="female">female</option>
+                        <option value="other">other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="col border border-1 p-3 text-white">
+                <div class="input-box2 container">
+                    <label for="name2" class="form-label text-white float-start fs-5">Enter Your Partner Name</label>
+                    <input id="name2" type="text" class="form-control bg-dark text-light" >
+                    <select id="select2" class="form-select mt-3 w-50 bg-dark text-light">
+                        <option value="male">male</option>
+                        <option value="female">female</option>
+                        <option value="other">other</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn mt-4 mb-2 fs-5" type="button" id="btn">Calculate 😉</button>
+        <h4 id="error" class="mb-3"></h4>
+
+        <div class="progress-box mb-4 w-75 m-auto">
+            <div class="progress">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+
+            <p class="mt-3" id="result"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

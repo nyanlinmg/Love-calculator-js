@@ -1,0 +1,36 @@
+    body{
+        background-color: black;
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+        cursor: pointer;
+    }
+
+    .container{
+        border-radius: 30px;
+    }
+
+    .title{
+        font-size: 38px;
+        color: palevioletred;
+    }
+
+    #btn{
+        background-color: rgb(248, 66, 97);
+        color: black;
+    }
+
+    #btn:hover{
+        background-color: rgb(247, 95, 120);
+        box-shadow: 0px 0px 15px rgb(238, 7, 7);
+    }
+
+    #btn:active{
+        background-color: rgb(246, 48, 81);
+    }
+
+    .progress{
+        height: 20px;
+        border-radius: 20px;
+        display: none;
+    }
